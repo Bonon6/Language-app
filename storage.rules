@@ -1,0 +1,28 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // User files - only owners can read/write
+    match /users/{userId}/{allPaths=**} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId) &&
+        request.resource.size < 10 * 1024 * 1024 && // Max 10MB
+        (request.resource.contentType.matches('image/.*') ||
+         request.resource.contentType.matches('audio/.*'));
+    }
+
+    // TTS files - readable by authenticated users
+    match /tts/{allPaths=**} {
+      allow read: if isSignedIn();
+      allow write: if false; // Only via Cloud Functions
+    }
+  }
+}

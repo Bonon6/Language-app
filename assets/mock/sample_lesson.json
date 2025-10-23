@@ -1,0 +1,42 @@
+{
+  "id": "mock_lesson_1",
+  "title": "The Curious Cat",
+  "titleVn": "Chú Mèo Tò Mò",
+  "type": "focus",
+  "content": "There once was a curious cat named Mimi. She loved to explore the garden every morning. One day, she found a beautiful butterfly and followed it through the flowers.",
+  "contentVn": "Ngày xưa có một chú mèo tò mò tên Mimi. Cô ấy thích khám phá khu vườn mỗi sáng. Một ngày nọ, cô ấy tìm thấy một con bướm xinh đẹp và đi theo nó qua những bông hoa.",
+  "segments": [
+    {
+      "textEn": "There once was a curious cat named Mimi.",
+      "textVn": "Ngày xưa có một chú mèo tò mò tên Mimi.",
+      "startTime": 0,
+      "endTime": 3000
+    },
+    {
+      "textEn": "She loved to explore the garden every morning.",
+      "textVn": "Cô ấy thích khám phá khu vườn mỗi sáng.",
+      "startTime": 3000,
+      "endTime": 6000
+    },
+    {
+      "textEn": "One day, she found a beautiful butterfly.",
+      "textVn": "Một ngày nọ, cô ấy tìm thấy một con bướm xinh đẹp.",
+      "startTime": 6000,
+      "endTime": 9000
+    },
+    {
+      "textEn": "She followed it through the flowers.",
+      "textVn": "Cô ấy đi theo nó qua những bông hoa.",
+      "startTime": 9000,
+      "endTime": 12000
+    }
+  ],
+  "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+  "imageUrls": [],
+  "metadata": {
+    "difficulty": "beginner",
+    "topic": "animals",
+    "duration": 12
+  },
+  "createdAt": "2024-01-01T00:00:00.000Z"
+}
